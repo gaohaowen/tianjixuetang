@@ -1,0 +1,11 @@
+spring:
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+      discovery:
+        namespace: public
+        group: DEFAULT_GROUP
+logging:
+  level:
+    com.tianji: debug
+    com.alibaba.nacos: info

@@ -1,0 +1,18 @@
+services:
+  openproject:
+    container_name: openproject
+    image: openproject/community:14
+    restart: always
+    ports:
+      - "3000:80"
+    environment:
+      OPENPROJECT_HOST__NAME: localhost:3000
+      OPENPROJECT_SECRET_KEY_BASE: tianji-secret-key-2024-openproject
+      OPENPROJECT_DEFAULT__LANGUAGE: zh
+    volumes:
+      - openproject-pgdata:/var/openproject/pgdata
+      - openproject-static:/var/openproject/assets
+
+volumes:
+  openproject-pgdata:
+  openproject-static:
